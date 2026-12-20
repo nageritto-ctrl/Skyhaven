@@ -1,0 +1,11 @@
+name = "skyhaven-tycoon"
+main = "src/worker.js"
+compatibility_date = "2025-01-15"
+
+[[durable_objects.bindings]]
+name = "ROOM_DO"
+class_name = "RoomDO"
+
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["RoomDO"]
